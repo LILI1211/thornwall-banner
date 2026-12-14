@@ -1,4 +1,6 @@
 [![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/LILI1211/thornwall-banner/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/LILI1211/thornwall-banner/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 
 # THORNWALL BANNER — hold the gate or lose the village: 4 chapters, 5 hero classes, 6 foe types, 11 abilities, 8 terrains, counterattacks, stun & poison, powder bombs, reinforcements, a scoring enemy AI, 3 difficulties
 
